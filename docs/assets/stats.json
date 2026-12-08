@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T13:25:28.019Z",
-  "downloads_total": 2106,
-  "launches_total": 14975,
-  "weekly_launches": 982,
+  "updated": "2026-12-08T14:26:03.571Z",
+  "downloads_total": 2126,
+  "launches_total": 15097,
+  "weekly_launches": 871,
   "history": [
     {
       "date": "2026-07-10",
@@ -753,6 +753,11 @@
       "date": "2026-12-07",
       "downloads": 2106,
       "launches": 14975
+    },
+    {
+      "date": "2026-12-08",
+      "downloads": 2126,
+      "launches": 15097
     }
   ]
 }
